@@ -30,7 +30,7 @@
   "author": "Dawid Drelichowski",
   "license": "ISC",
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.6",
+    "@11ty/eleventy": "^3.1.8",
     "@eslint/css": "^2.0.1",
     "@eslint/js": "^10.0.1",
     "@html-eslint/eslint-plugin": "^0.68.0",

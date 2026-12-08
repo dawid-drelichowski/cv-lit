@@ -42,7 +42,7 @@
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-yml": "^3.10.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "js-yaml": "^5.1.0",
     "lit-analyzer": "^2.0.3",
     "prettier": "^3.10.2",

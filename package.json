@@ -34,7 +34,7 @@
     "@eslint/css": "^2.0.1",
     "@eslint/js": "^10.0.1",
     "@html-eslint/eslint-plugin": "^0.69.0",
-    "@percy/cli": "^1.33.1",
+    "@percy/cli": "^1.33.2",
     "@percy/playwright": "^1.1.2",
     "@playwright/test": "^1.66.0",
     "@types/node": "^25.9.2",

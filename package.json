@@ -37,7 +37,7 @@
     "@percy/cli": "^1.33.2",
     "@percy/playwright": "^1.1.2",
     "@playwright/test": "^1.66.1",
-    "@types/node": "^25.9.2",
+    "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
